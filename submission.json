@@ -1,0 +1,7 @@
+{
+  "prompt": "A desolate, high-resolution editorial photograph shot from an extreme, bird’s-eye high angle directly looking down on a massive, cracked salt flat. A single, tiny, solitary human figure walks across the expanse... [PASTE YOUR FULL FINAL PROMPT HERE, DO NOT LEAVE THE ELLIPSIS]",
+  "model": "DALL-E 3 via OpenAI (ChatGPT Plus) OR Banana (Gemini Imagen)",
+  "dataset_name": "Mismanaged plastic waste per capita (2019)",
+  "dataset_url": "https://ourworldindata.org/plastic-pollution",
+  "insight": "In the nation of Comoros, the weight of mismanaged plastic per person is 69.5kg, effectively a one-to-one ratio where every citizen is shadowed by their own body weight in plastic pollution."
+}
